@@ -1,0 +1,12 @@
+[
+  {
+    "code":"GREATER_ESSEX",
+    "name":"Greater Essex",
+    "lsoa_count":1111,
+    "most_deprived_lsoa_count":128,
+    "pct_lsoas_most_deprived":11.52,
+    "population_in_most_deprived_lsoas":218004,
+    "pct_population_in_most_deprived_lsoas":11.72,
+    "source_year":2025
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "id": "summer_2026_anomaly",
+  "title": "Relative heat anomaly",
+  "unit": "Â°C difference",
+  "date": "2026",
+  "category": "Historical heat",
+  "source": "Landsat 8/9 sampled summer observations",
+  "bounds": [
+    [
+      51.42935846014145,
+      -0.030761924060498526
+    ],
+    [
+      52.10080191890377,
+      1.3064979981878455
+    ]
+  ],
+  "projected_bounds": {
+    "west": -3424.4017222360467,
+    "south": 6697596.578264792,
+    "east": 145438.69188070224,
+    "north": 6818372.295716233
+  },
+  "width": 1200,
+  "height": 974,
+  "colour_scale": {
+    "min": -10,
+    "max": 10,
+    "palette": "RdYlBu_r"
+  },
+  "encoding": {
+    "scale": 100,
+    "offset": 100,
+    "formula": "(red*65536+green*256+blue)/scale-offset"
+  },
+  "files": {
+    "overlay": "layers/summer_2026_anomaly/overlay.png",
+    "values": "layers/summer_2026_anomaly/values.png"
+  },
+  "legend": [
+    {
+      "value": -10.0,
+      "color": "#313695"
+    },
+    {
+      "value": -6.666666666666666,
+      "color": "#6399c7"
+    },
+    {
+      "value": -3.333333333333333,
+      "color": "#bde2ee"
+    },
+    {
+      "value": 0.0,
+      "color": "#fffebe"
+    },
+    {
+      "value": 3.333333333333334,
+      "color": "#fdbf71"
+    },
+    {
+      "value": 6.666666666666668,
+      "color": "#ea5739"
+    },
+    {
+      "value": 10.0,
+      "color": "#a50026"
+    }
+  ],
+  "categorical": false,
+  "source_multiplier": 1
+}

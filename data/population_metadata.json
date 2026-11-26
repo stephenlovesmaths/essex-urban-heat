@@ -1,0 +1,12 @@
+{
+    "source": "ONS Census 2021 TS007A via Nomis",
+    "reference_date": "2021-03-21",
+    "url": "https://www.nomisweb.co.uk/output/census/2021/census2021-ts007a.zip",
+    "limitations": [
+        "Population based on Census 2021",
+        "Not current population estimates",
+        "Density uses project boundary area",
+        "2024 ward population not yet calculated",
+        "Population indicators are not individual risk estimates"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "source": "MHCLG English Indices of Deprivation 2025",
+    "source_url": "https://www.gov.uk/government/statistics/english-indices-of-deprivation-2025",
+    "year": 2025,
+    "population_year": 2021,
+    "geography": "2021 LSOAs",
+    "licence": "Open Government Licence v3.0",
+    "limitations": [
+        "Decile 1 is most deprived nationally",
+        "Decile 10 is least deprived nationally",
+        "Population counts are from Census 2021",
+        "Area deprivation does not imply individual deprivation",
+        "District summaries are locally derived",
+        "Population in deprived areas is not a count of deprived people",
+        "No official MSOA or ward deciles assigned"
+    ]
+}

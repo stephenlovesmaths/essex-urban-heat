@@ -1,0 +1,22 @@
+{
+    "area": "Greater Essex",
+    "counts": {
+        "greater_essex": 1,
+        "districts": 14,
+        "wards": 257,
+        "msoas": 215,
+        "lsoas": 1111
+    },
+    "sources": {
+        "districts": "Local Authority Districts (May 2024) Boundaries UK BGC",
+        "wards": "Wards (May 2024) Boundaries UK BGC",
+        "msoas": "Middle layer Super Output Areas (December 2021) Boundaries EW BSC (V3) and Rural Urban Classification",
+        "lsoas": "Lower layer Super Output Areas (December 2021) Boundaries EW BSC (V4) and Rural Urban Classification"
+    },
+    "bounds": [
+        -0.0197431177734428,
+        51.4511175073083,
+        1.29498005460491,
+        52.0926741544765
+    ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "cropland",
+  "title": "Cropland",
+  "unit": "%",
+  "date": "2021",
+  "category": "Land cover",
+  "source": "ESA WorldCover 2021",
+  "bounds": [
+    [
+      51.42935846014145,
+      -0.030761924060498526
+    ],
+    [
+      52.10080191890377,
+      1.3064979981878455
+    ]
+  ],
+  "projected_bounds": {
+    "west": -3424.4017222360467,
+    "south": 6697596.578264792,
+    "east": 145438.69188070224,
+    "north": 6818372.295716233
+  },
+  "width": 1200,
+  "height": 974,
+  "colour_scale": {
+    "min": 0,
+    "max": 100,
+    "palette": "YlOrBr"
+  },
+  "encoding": {
+    "scale": 100,
+    "offset": 100,
+    "formula": "(red*65536+green*256+blue)/scale-offset"
+  },
+  "files": {
+    "overlay": "layers/cropland/overlay.png",
+    "values": "layers/cropland/values.png"
+  },
+  "legend": [
+    {
+      "value": 0.0,
+      "color": "#ffffe5"
+    },
+    {
+      "value": 16.666666666666668,
+      "color": "#fff1ae"
+    },
+    {
+      "value": 33.333333333333336,
+      "color": "#fece65"
+    },
+    {
+      "value": 50.0,
+      "color": "#fe9829"
+    },
+    {
+      "value": 66.66666666666667,
+      "color": "#e1640e"
+    },
+    {
+      "value": 83.33333333333334,
+      "color": "#a93c03"
+    },
+    {
+      "value": 100.0,
+      "color": "#662506"
+    }
+  ],
+  "categorical": false,
+  "source_multiplier": 1
+}

@@ -1,0 +1,59 @@
+{
+    "title": "Essex Urban Heat Intelligence",
+    "indicator": "Land surface temperature",
+    "unit": "Celsius",
+    "date": "2026-07-29",
+    "source": "Landsat Collection 2 Level 2",
+    "crs": "EPSG:3857",
+    "width": 3074,
+    "height": 2494,
+    "bounds": [
+        [
+            51.42935846014145,
+            -0.030761924060498526
+        ],
+        [
+            52.10080191890377,
+            1.3064979981878455
+        ]
+    ],
+    "projected_bounds": {
+        "west": -3424.4017222360467,
+        "south": 6697596.578264792,
+        "east": 145438.69188070224,
+        "north": 6818372.295716233
+    },
+    "colour_scale": {
+        "min": 25.0,
+        "max": 55.0,
+        "palette": "RdYlBu_r"
+    },
+    "encoding": {
+        "formula": "(red * 256 + green) / 100 - 100",
+        "nodata_alpha": 0
+    },
+    "files": {
+        "overlay": "temperature_overlay.png",
+        "values": "temperature_values.png"
+    },
+    "observation": {
+        "date": "2026-07-29",
+        "satellite": "landsat-9",
+        "scene_id": "LC09_L2SP_201024_20260729_02_T1",
+        "resolution_m": 30,
+        "valid_pixels": 4057092,
+        "coverage_pct": 99.48,
+        "mean_celsius": 42.4,
+        "median_celsius": 42.92,
+        "minimum_celsius": 24.47,
+        "maximum_celsius": 58.81,
+        "p95_celsius": 46.38
+    },
+    "limitations": [
+        "Surface temperature, not air temperature",
+        "30m source product grid spacing",
+        "Approximately 100m native thermal resolution",
+        "Single satellite observation",
+        "Preliminary results pending quality assurance"
+    ]
+}

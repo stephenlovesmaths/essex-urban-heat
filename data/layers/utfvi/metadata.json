@@ -1,0 +1,69 @@
+{
+  "id": "utfvi",
+  "title": "Relative thermal conditions (UTFVI)",
+  "unit": "index",
+  "date": "2026-07-29",
+  "source": "Landsat 9",
+  "bounds": [
+    [
+      51.42935846014145,
+      -0.030761924060498526
+    ],
+    [
+      52.10080191890377,
+      1.3064979981878455
+    ]
+  ],
+  "projected_bounds": {
+    "west": -3424.4017222360467,
+    "south": 6697596.578264792,
+    "east": 145438.69188070224,
+    "north": 6818372.295716233
+  },
+  "width": 3074,
+  "height": 2494,
+  "colour_scale": {
+    "min": -0.025,
+    "max": 0.025,
+    "palette": "RdYlGn_r"
+  },
+  "encoding": {
+    "scale": 100000,
+    "offset": 0.3,
+    "formula": "(red*65536+green*256+blue)/scale-offset"
+  },
+  "files": {
+    "overlay": "layers/utfvi/overlay.png",
+    "values": "layers/utfvi/values.png"
+  },
+  "legend": [
+    {
+      "value": -0.025,
+      "color": "#006837"
+    },
+    {
+      "value": -0.01666666666666667,
+      "color": "#4bb05c"
+    },
+    {
+      "value": -0.008333333333333335,
+      "color": "#b7e075"
+    },
+    {
+      "value": 0.0,
+      "color": "#fffebe"
+    },
+    {
+      "value": 0.008333333333333331,
+      "color": "#fdbf6f"
+    },
+    {
+      "value": 0.016666666666666663,
+      "color": "#ea5739"
+    },
+    {
+      "value": 0.025,
+      "color": "#a50026"
+    }
+  ]
+}

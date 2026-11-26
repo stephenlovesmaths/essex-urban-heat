@@ -1,0 +1,14 @@
+[
+  {
+    "code":"GREATER_ESSEX",
+    "name":"Greater Essex",
+    "area_km2":3670.3851002258,
+    "population":1860217,
+    "population_65_plus":368401,
+    "population_85_plus":49769,
+    "population_density":506.82,
+    "pct_65_plus":19.8,
+    "pct_85_plus":2.68,
+    "source_year":2021
+  }
+]

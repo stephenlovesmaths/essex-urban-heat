@@ -1,0 +1,69 @@
+{
+  "id": "slope",
+  "title": "Surface slope",
+  "unit": "degrees",
+  "date": null,
+  "source": "Copernicus DEM GLO-30 (digital surface model)",
+  "bounds": [
+    [
+      51.42935846014145,
+      -0.030761924060498526
+    ],
+    [
+      52.10080191890377,
+      1.3064979981878455
+    ]
+  ],
+  "projected_bounds": {
+    "west": -3424.4017222360467,
+    "south": 6697596.578264792,
+    "east": 145438.69188070224,
+    "north": 6818372.295716233
+  },
+  "width": 3074,
+  "height": 2494,
+  "colour_scale": {
+    "min": 0,
+    "max": 15,
+    "palette": "YlOrBr"
+  },
+  "encoding": {
+    "scale": 100,
+    "offset": 0,
+    "formula": "(red*65536+green*256+blue)/scale-offset"
+  },
+  "files": {
+    "overlay": "layers/slope/overlay.png",
+    "values": "layers/slope/values.png"
+  },
+  "legend": [
+    {
+      "value": 0.0,
+      "color": "#ffffe5"
+    },
+    {
+      "value": 2.5,
+      "color": "#fff1ae"
+    },
+    {
+      "value": 5.0,
+      "color": "#fece65"
+    },
+    {
+      "value": 7.5,
+      "color": "#fe9829"
+    },
+    {
+      "value": 10.0,
+      "color": "#e1640e"
+    },
+    {
+      "value": 12.5,
+      "color": "#a93c03"
+    },
+    {
+      "value": 15.0,
+      "color": "#662506"
+    }
+  ]
+}

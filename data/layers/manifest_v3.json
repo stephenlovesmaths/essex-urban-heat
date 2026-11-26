@@ -1,0 +1,3755 @@
+[
+  {
+    "id": "ndvi",
+    "title": "Vegetation index (NDVI)",
+    "unit": "index",
+    "date": "2026-07-29",
+    "source": "Landsat 9",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 3074,
+    "height": 2494,
+    "colour_scale": {
+      "min": -1,
+      "max": 1,
+      "palette": "RdYlGn"
+    },
+    "encoding": {
+      "scale": 10000,
+      "offset": 1,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/ndvi/overlay.png",
+      "values": "layers/ndvi/values.png"
+    },
+    "legend": [
+      {
+        "value": -1.0,
+        "color": "#a50026"
+      },
+      {
+        "value": -0.6666666666666667,
+        "color": "#ea5739"
+      },
+      {
+        "value": -0.33333333333333337,
+        "color": "#fdbf6f"
+      },
+      {
+        "value": 0.0,
+        "color": "#feffbe"
+      },
+      {
+        "value": 0.33333333333333326,
+        "color": "#b7e075"
+      },
+      {
+        "value": 0.6666666666666665,
+        "color": "#4bb05c"
+      },
+      {
+        "value": 1.0,
+        "color": "#006837"
+      }
+    ]
+  },
+  {
+    "id": "suhi",
+    "title": "Vegetated-reference heat anomaly",
+    "unit": "°C difference",
+    "date": "2026-07-29",
+    "source": "Landsat 9",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 3074,
+    "height": 2494,
+    "colour_scale": {
+      "min": -15,
+      "max": 15,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/suhi/overlay.png",
+      "values": "layers/suhi/values.png"
+    },
+    "legend": [
+      {
+        "value": -15.0,
+        "color": "#313695"
+      },
+      {
+        "value": -10.0,
+        "color": "#6399c7"
+      },
+      {
+        "value": -5.0,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 0.0,
+        "color": "#fffebe"
+      },
+      {
+        "value": 5.0,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 10.0,
+        "color": "#ea5739"
+      },
+      {
+        "value": 15.0,
+        "color": "#a50026"
+      }
+    ]
+  },
+  {
+    "id": "utfvi",
+    "title": "Relative thermal conditions (UTFVI)",
+    "unit": "index",
+    "date": "2026-07-29",
+    "source": "Landsat 9",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 3074,
+    "height": 2494,
+    "colour_scale": {
+      "min": -0.025,
+      "max": 0.025,
+      "palette": "RdYlGn_r"
+    },
+    "encoding": {
+      "scale": 100000,
+      "offset": 0.3,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/utfvi/overlay.png",
+      "values": "layers/utfvi/values.png"
+    },
+    "legend": [
+      {
+        "value": -0.025,
+        "color": "#006837"
+      },
+      {
+        "value": -0.01666666666666667,
+        "color": "#4bb05c"
+      },
+      {
+        "value": -0.008333333333333335,
+        "color": "#b7e075"
+      },
+      {
+        "value": 0.0,
+        "color": "#fffebe"
+      },
+      {
+        "value": 0.008333333333333331,
+        "color": "#fdbf6f"
+      },
+      {
+        "value": 0.016666666666666663,
+        "color": "#ea5739"
+      },
+      {
+        "value": 0.025,
+        "color": "#a50026"
+      }
+    ]
+  },
+  {
+    "id": "elevation",
+    "title": "Surface elevation",
+    "unit": "m",
+    "date": null,
+    "source": "Copernicus DEM GLO-30 (digital surface model)",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 3074,
+    "height": 2494,
+    "colour_scale": {
+      "min": 0,
+      "max": 150,
+      "palette": "terrain"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/elevation/overlay.png",
+      "values": "layers/elevation/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#333399"
+      },
+      {
+        "value": 25.0,
+        "color": "#00a0e8"
+      },
+      {
+        "value": 50.0,
+        "color": "#55dd77"
+      },
+      {
+        "value": 75.0,
+        "color": "#fefe98"
+      },
+      {
+        "value": 100.0,
+        "color": "#aa926b"
+      },
+      {
+        "value": 125.0,
+        "color": "#ab938e"
+      },
+      {
+        "value": 150.0,
+        "color": "#ffffff"
+      }
+    ]
+  },
+  {
+    "id": "slope",
+    "title": "Surface slope",
+    "unit": "degrees",
+    "date": null,
+    "source": "Copernicus DEM GLO-30 (digital surface model)",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 3074,
+    "height": 2494,
+    "colour_scale": {
+      "min": 0,
+      "max": 15,
+      "palette": "YlOrBr"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 0,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/slope/overlay.png",
+      "values": "layers/slope/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#ffffe5"
+      },
+      {
+        "value": 2.5,
+        "color": "#fff1ae"
+      },
+      {
+        "value": 5.0,
+        "color": "#fece65"
+      },
+      {
+        "value": 7.5,
+        "color": "#fe9829"
+      },
+      {
+        "value": 10.0,
+        "color": "#e1640e"
+      },
+      {
+        "value": 12.5,
+        "color": "#a93c03"
+      },
+      {
+        "value": 15.0,
+        "color": "#662506"
+      }
+    ]
+  },
+  {
+    "id": "aspect",
+    "title": "Downslope aspect",
+    "unit": "degrees",
+    "date": null,
+    "source": "Copernicus DEM GLO-30 (digital surface model)",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 3074,
+    "height": 2494,
+    "colour_scale": {
+      "min": 0,
+      "max": 360,
+      "palette": "twilight"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 0,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/aspect/overlay.png",
+      "values": "layers/aspect/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#e2d9e2"
+      },
+      {
+        "value": 60.0,
+        "color": "#7ba1c2"
+      },
+      {
+        "value": 120.0,
+        "color": "#5e43a5"
+      },
+      {
+        "value": 180.0,
+        "color": "#2f1436"
+      },
+      {
+        "value": 240.0,
+        "color": "#8e2c50"
+      },
+      {
+        "value": 300.0,
+        "color": "#c68a6d"
+      },
+      {
+        "value": 360.0,
+        "color": "#e2d9e2"
+      }
+    ]
+  },
+  {
+    "id": "summer_2017_mean",
+    "title": "Sampled summer mean",
+    "unit": "Â°C",
+    "date": "2017",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2017_mean/overlay.png",
+      "values": "layers/summer_2017_mean/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2017_max",
+    "title": "Sampled summer maximum",
+    "unit": "Â°C",
+    "date": "2017",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2017_max/overlay.png",
+      "values": "layers/summer_2017_max/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2017_anomaly",
+    "title": "Relative heat anomaly",
+    "unit": "Â°C difference",
+    "date": "2017",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": -10,
+      "max": 10,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2017_anomaly/overlay.png",
+      "values": "layers/summer_2017_anomaly/values.png"
+    },
+    "legend": [
+      {
+        "value": -10.0,
+        "color": "#313695"
+      },
+      {
+        "value": -6.666666666666666,
+        "color": "#6399c7"
+      },
+      {
+        "value": -3.333333333333333,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 0.0,
+        "color": "#fffebe"
+      },
+      {
+        "value": 3.333333333333334,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 6.666666666666668,
+        "color": "#ea5739"
+      },
+      {
+        "value": 10.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2017_hot_frequency",
+    "title": "Hotspot frequency",
+    "unit": "%",
+    "date": "2017",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 100,
+      "palette": "YlOrRd"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2017_hot_frequency/overlay.png",
+      "values": "layers/summer_2017_hot_frequency/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#ffffcc"
+      },
+      {
+        "value": 16.666666666666668,
+        "color": "#ffe793"
+      },
+      {
+        "value": 33.333333333333336,
+        "color": "#febf5a"
+      },
+      {
+        "value": 50.0,
+        "color": "#fd8c3c"
+      },
+      {
+        "value": 66.66666666666667,
+        "color": "#f43d25"
+      },
+      {
+        "value": 83.33333333333334,
+        "color": "#c90823"
+      },
+      {
+        "value": 100.0,
+        "color": "#800026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2017_count",
+    "title": "Valid observation count",
+    "unit": "observations",
+    "date": "2017",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 8,
+      "palette": "viridis"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2017_count/overlay.png",
+      "values": "layers/summer_2017_count/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#440154"
+      },
+      {
+        "value": 1.3333333333333333,
+        "color": "#443983"
+      },
+      {
+        "value": 2.6666666666666665,
+        "color": "#31688e"
+      },
+      {
+        "value": 4.0,
+        "color": "#21918c"
+      },
+      {
+        "value": 5.333333333333333,
+        "color": "#35b779"
+      },
+      {
+        "value": 6.666666666666666,
+        "color": "#90d743"
+      },
+      {
+        "value": 8.0,
+        "color": "#fde725"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2018_mean",
+    "title": "Sampled summer mean",
+    "unit": "Â°C",
+    "date": "2018",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2018_mean/overlay.png",
+      "values": "layers/summer_2018_mean/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2018_max",
+    "title": "Sampled summer maximum",
+    "unit": "Â°C",
+    "date": "2018",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2018_max/overlay.png",
+      "values": "layers/summer_2018_max/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2018_anomaly",
+    "title": "Relative heat anomaly",
+    "unit": "Â°C difference",
+    "date": "2018",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": -10,
+      "max": 10,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2018_anomaly/overlay.png",
+      "values": "layers/summer_2018_anomaly/values.png"
+    },
+    "legend": [
+      {
+        "value": -10.0,
+        "color": "#313695"
+      },
+      {
+        "value": -6.666666666666666,
+        "color": "#6399c7"
+      },
+      {
+        "value": -3.333333333333333,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 0.0,
+        "color": "#fffebe"
+      },
+      {
+        "value": 3.333333333333334,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 6.666666666666668,
+        "color": "#ea5739"
+      },
+      {
+        "value": 10.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2018_hot_frequency",
+    "title": "Hotspot frequency",
+    "unit": "%",
+    "date": "2018",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 100,
+      "palette": "YlOrRd"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2018_hot_frequency/overlay.png",
+      "values": "layers/summer_2018_hot_frequency/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#ffffcc"
+      },
+      {
+        "value": 16.666666666666668,
+        "color": "#ffe793"
+      },
+      {
+        "value": 33.333333333333336,
+        "color": "#febf5a"
+      },
+      {
+        "value": 50.0,
+        "color": "#fd8c3c"
+      },
+      {
+        "value": 66.66666666666667,
+        "color": "#f43d25"
+      },
+      {
+        "value": 83.33333333333334,
+        "color": "#c90823"
+      },
+      {
+        "value": 100.0,
+        "color": "#800026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2018_count",
+    "title": "Valid observation count",
+    "unit": "observations",
+    "date": "2018",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 8,
+      "palette": "viridis"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2018_count/overlay.png",
+      "values": "layers/summer_2018_count/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#440154"
+      },
+      {
+        "value": 1.3333333333333333,
+        "color": "#443983"
+      },
+      {
+        "value": 2.6666666666666665,
+        "color": "#31688e"
+      },
+      {
+        "value": 4.0,
+        "color": "#21918c"
+      },
+      {
+        "value": 5.333333333333333,
+        "color": "#35b779"
+      },
+      {
+        "value": 6.666666666666666,
+        "color": "#90d743"
+      },
+      {
+        "value": 8.0,
+        "color": "#fde725"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2020_mean",
+    "title": "Sampled summer mean",
+    "unit": "Â°C",
+    "date": "2020",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2020_mean/overlay.png",
+      "values": "layers/summer_2020_mean/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2020_max",
+    "title": "Sampled summer maximum",
+    "unit": "Â°C",
+    "date": "2020",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2020_max/overlay.png",
+      "values": "layers/summer_2020_max/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2020_anomaly",
+    "title": "Relative heat anomaly",
+    "unit": "Â°C difference",
+    "date": "2020",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": -10,
+      "max": 10,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2020_anomaly/overlay.png",
+      "values": "layers/summer_2020_anomaly/values.png"
+    },
+    "legend": [
+      {
+        "value": -10.0,
+        "color": "#313695"
+      },
+      {
+        "value": -6.666666666666666,
+        "color": "#6399c7"
+      },
+      {
+        "value": -3.333333333333333,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 0.0,
+        "color": "#fffebe"
+      },
+      {
+        "value": 3.333333333333334,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 6.666666666666668,
+        "color": "#ea5739"
+      },
+      {
+        "value": 10.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2020_count",
+    "title": "Valid observation count",
+    "unit": "observations",
+    "date": "2020",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 8,
+      "palette": "viridis"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2020_count/overlay.png",
+      "values": "layers/summer_2020_count/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#440154"
+      },
+      {
+        "value": 1.3333333333333333,
+        "color": "#443983"
+      },
+      {
+        "value": 2.6666666666666665,
+        "color": "#31688e"
+      },
+      {
+        "value": 4.0,
+        "color": "#21918c"
+      },
+      {
+        "value": 5.333333333333333,
+        "color": "#35b779"
+      },
+      {
+        "value": 6.666666666666666,
+        "color": "#90d743"
+      },
+      {
+        "value": 8.0,
+        "color": "#fde725"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2022_mean",
+    "title": "Sampled summer mean",
+    "unit": "Â°C",
+    "date": "2022",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2022_mean/overlay.png",
+      "values": "layers/summer_2022_mean/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2022_max",
+    "title": "Sampled summer maximum",
+    "unit": "Â°C",
+    "date": "2022",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2022_max/overlay.png",
+      "values": "layers/summer_2022_max/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2022_anomaly",
+    "title": "Relative heat anomaly",
+    "unit": "Â°C difference",
+    "date": "2022",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": -10,
+      "max": 10,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2022_anomaly/overlay.png",
+      "values": "layers/summer_2022_anomaly/values.png"
+    },
+    "legend": [
+      {
+        "value": -10.0,
+        "color": "#313695"
+      },
+      {
+        "value": -6.666666666666666,
+        "color": "#6399c7"
+      },
+      {
+        "value": -3.333333333333333,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 0.0,
+        "color": "#fffebe"
+      },
+      {
+        "value": 3.333333333333334,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 6.666666666666668,
+        "color": "#ea5739"
+      },
+      {
+        "value": 10.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2022_hot_frequency",
+    "title": "Hotspot frequency",
+    "unit": "%",
+    "date": "2022",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 100,
+      "palette": "YlOrRd"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2022_hot_frequency/overlay.png",
+      "values": "layers/summer_2022_hot_frequency/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#ffffcc"
+      },
+      {
+        "value": 16.666666666666668,
+        "color": "#ffe793"
+      },
+      {
+        "value": 33.333333333333336,
+        "color": "#febf5a"
+      },
+      {
+        "value": 50.0,
+        "color": "#fd8c3c"
+      },
+      {
+        "value": 66.66666666666667,
+        "color": "#f43d25"
+      },
+      {
+        "value": 83.33333333333334,
+        "color": "#c90823"
+      },
+      {
+        "value": 100.0,
+        "color": "#800026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2022_count",
+    "title": "Valid observation count",
+    "unit": "observations",
+    "date": "2022",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 8,
+      "palette": "viridis"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2022_count/overlay.png",
+      "values": "layers/summer_2022_count/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#440154"
+      },
+      {
+        "value": 1.3333333333333333,
+        "color": "#443983"
+      },
+      {
+        "value": 2.6666666666666665,
+        "color": "#31688e"
+      },
+      {
+        "value": 4.0,
+        "color": "#21918c"
+      },
+      {
+        "value": 5.333333333333333,
+        "color": "#35b779"
+      },
+      {
+        "value": 6.666666666666666,
+        "color": "#90d743"
+      },
+      {
+        "value": 8.0,
+        "color": "#fde725"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2023_mean",
+    "title": "Sampled summer mean",
+    "unit": "Â°C",
+    "date": "2023",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2023_mean/overlay.png",
+      "values": "layers/summer_2023_mean/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2023_max",
+    "title": "Sampled summer maximum",
+    "unit": "Â°C",
+    "date": "2023",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2023_max/overlay.png",
+      "values": "layers/summer_2023_max/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2023_anomaly",
+    "title": "Relative heat anomaly",
+    "unit": "Â°C difference",
+    "date": "2023",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": -10,
+      "max": 10,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2023_anomaly/overlay.png",
+      "values": "layers/summer_2023_anomaly/values.png"
+    },
+    "legend": [
+      {
+        "value": -10.0,
+        "color": "#313695"
+      },
+      {
+        "value": -6.666666666666666,
+        "color": "#6399c7"
+      },
+      {
+        "value": -3.333333333333333,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 0.0,
+        "color": "#fffebe"
+      },
+      {
+        "value": 3.333333333333334,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 6.666666666666668,
+        "color": "#ea5739"
+      },
+      {
+        "value": 10.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2023_hot_frequency",
+    "title": "Hotspot frequency",
+    "unit": "%",
+    "date": "2023",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 100,
+      "palette": "YlOrRd"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2023_hot_frequency/overlay.png",
+      "values": "layers/summer_2023_hot_frequency/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#ffffcc"
+      },
+      {
+        "value": 16.666666666666668,
+        "color": "#ffe793"
+      },
+      {
+        "value": 33.333333333333336,
+        "color": "#febf5a"
+      },
+      {
+        "value": 50.0,
+        "color": "#fd8c3c"
+      },
+      {
+        "value": 66.66666666666667,
+        "color": "#f43d25"
+      },
+      {
+        "value": 83.33333333333334,
+        "color": "#c90823"
+      },
+      {
+        "value": 100.0,
+        "color": "#800026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2023_count",
+    "title": "Valid observation count",
+    "unit": "observations",
+    "date": "2023",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 8,
+      "palette": "viridis"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2023_count/overlay.png",
+      "values": "layers/summer_2023_count/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#440154"
+      },
+      {
+        "value": 1.3333333333333333,
+        "color": "#443983"
+      },
+      {
+        "value": 2.6666666666666665,
+        "color": "#31688e"
+      },
+      {
+        "value": 4.0,
+        "color": "#21918c"
+      },
+      {
+        "value": 5.333333333333333,
+        "color": "#35b779"
+      },
+      {
+        "value": 6.666666666666666,
+        "color": "#90d743"
+      },
+      {
+        "value": 8.0,
+        "color": "#fde725"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2024_mean",
+    "title": "Sampled summer mean",
+    "unit": "Â°C",
+    "date": "2024",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2024_mean/overlay.png",
+      "values": "layers/summer_2024_mean/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2024_max",
+    "title": "Sampled summer maximum",
+    "unit": "Â°C",
+    "date": "2024",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2024_max/overlay.png",
+      "values": "layers/summer_2024_max/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2024_anomaly",
+    "title": "Relative heat anomaly",
+    "unit": "Â°C difference",
+    "date": "2024",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": -10,
+      "max": 10,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2024_anomaly/overlay.png",
+      "values": "layers/summer_2024_anomaly/values.png"
+    },
+    "legend": [
+      {
+        "value": -10.0,
+        "color": "#313695"
+      },
+      {
+        "value": -6.666666666666666,
+        "color": "#6399c7"
+      },
+      {
+        "value": -3.333333333333333,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 0.0,
+        "color": "#fffebe"
+      },
+      {
+        "value": 3.333333333333334,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 6.666666666666668,
+        "color": "#ea5739"
+      },
+      {
+        "value": 10.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2024_hot_frequency",
+    "title": "Hotspot frequency",
+    "unit": "%",
+    "date": "2024",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 100,
+      "palette": "YlOrRd"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2024_hot_frequency/overlay.png",
+      "values": "layers/summer_2024_hot_frequency/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#ffffcc"
+      },
+      {
+        "value": 16.666666666666668,
+        "color": "#ffe793"
+      },
+      {
+        "value": 33.333333333333336,
+        "color": "#febf5a"
+      },
+      {
+        "value": 50.0,
+        "color": "#fd8c3c"
+      },
+      {
+        "value": 66.66666666666667,
+        "color": "#f43d25"
+      },
+      {
+        "value": 83.33333333333334,
+        "color": "#c90823"
+      },
+      {
+        "value": 100.0,
+        "color": "#800026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2024_count",
+    "title": "Valid observation count",
+    "unit": "observations",
+    "date": "2024",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 8,
+      "palette": "viridis"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2024_count/overlay.png",
+      "values": "layers/summer_2024_count/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#440154"
+      },
+      {
+        "value": 1.3333333333333333,
+        "color": "#443983"
+      },
+      {
+        "value": 2.6666666666666665,
+        "color": "#31688e"
+      },
+      {
+        "value": 4.0,
+        "color": "#21918c"
+      },
+      {
+        "value": 5.333333333333333,
+        "color": "#35b779"
+      },
+      {
+        "value": 6.666666666666666,
+        "color": "#90d743"
+      },
+      {
+        "value": 8.0,
+        "color": "#fde725"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2025_mean",
+    "title": "Sampled summer mean",
+    "unit": "Â°C",
+    "date": "2025",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2025_mean/overlay.png",
+      "values": "layers/summer_2025_mean/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2025_max",
+    "title": "Sampled summer maximum",
+    "unit": "Â°C",
+    "date": "2025",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2025_max/overlay.png",
+      "values": "layers/summer_2025_max/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2025_anomaly",
+    "title": "Relative heat anomaly",
+    "unit": "Â°C difference",
+    "date": "2025",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": -10,
+      "max": 10,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2025_anomaly/overlay.png",
+      "values": "layers/summer_2025_anomaly/values.png"
+    },
+    "legend": [
+      {
+        "value": -10.0,
+        "color": "#313695"
+      },
+      {
+        "value": -6.666666666666666,
+        "color": "#6399c7"
+      },
+      {
+        "value": -3.333333333333333,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 0.0,
+        "color": "#fffebe"
+      },
+      {
+        "value": 3.333333333333334,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 6.666666666666668,
+        "color": "#ea5739"
+      },
+      {
+        "value": 10.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2025_hot_frequency",
+    "title": "Hotspot frequency",
+    "unit": "%",
+    "date": "2025",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 100,
+      "palette": "YlOrRd"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2025_hot_frequency/overlay.png",
+      "values": "layers/summer_2025_hot_frequency/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#ffffcc"
+      },
+      {
+        "value": 16.666666666666668,
+        "color": "#ffe793"
+      },
+      {
+        "value": 33.333333333333336,
+        "color": "#febf5a"
+      },
+      {
+        "value": 50.0,
+        "color": "#fd8c3c"
+      },
+      {
+        "value": 66.66666666666667,
+        "color": "#f43d25"
+      },
+      {
+        "value": 83.33333333333334,
+        "color": "#c90823"
+      },
+      {
+        "value": 100.0,
+        "color": "#800026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2025_count",
+    "title": "Valid observation count",
+    "unit": "observations",
+    "date": "2025",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 8,
+      "palette": "viridis"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2025_count/overlay.png",
+      "values": "layers/summer_2025_count/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#440154"
+      },
+      {
+        "value": 1.3333333333333333,
+        "color": "#443983"
+      },
+      {
+        "value": 2.6666666666666665,
+        "color": "#31688e"
+      },
+      {
+        "value": 4.0,
+        "color": "#21918c"
+      },
+      {
+        "value": 5.333333333333333,
+        "color": "#35b779"
+      },
+      {
+        "value": 6.666666666666666,
+        "color": "#90d743"
+      },
+      {
+        "value": 8.0,
+        "color": "#fde725"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2026_mean",
+    "title": "Sampled summer mean",
+    "unit": "Â°C",
+    "date": "2026",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2026_mean/overlay.png",
+      "values": "layers/summer_2026_mean/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2026_max",
+    "title": "Sampled summer maximum",
+    "unit": "Â°C",
+    "date": "2026",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 20,
+      "max": 55,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2026_max/overlay.png",
+      "values": "layers/summer_2026_max/values.png"
+    },
+    "legend": [
+      {
+        "value": 20.0,
+        "color": "#313695"
+      },
+      {
+        "value": 25.833333333333332,
+        "color": "#6399c7"
+      },
+      {
+        "value": 31.666666666666664,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 37.5,
+        "color": "#fffebe"
+      },
+      {
+        "value": 43.33333333333333,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 49.166666666666664,
+        "color": "#ea5739"
+      },
+      {
+        "value": 55.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2026_anomaly",
+    "title": "Relative heat anomaly",
+    "unit": "Â°C difference",
+    "date": "2026",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": -10,
+      "max": 10,
+      "palette": "RdYlBu_r"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2026_anomaly/overlay.png",
+      "values": "layers/summer_2026_anomaly/values.png"
+    },
+    "legend": [
+      {
+        "value": -10.0,
+        "color": "#313695"
+      },
+      {
+        "value": -6.666666666666666,
+        "color": "#6399c7"
+      },
+      {
+        "value": -3.333333333333333,
+        "color": "#bde2ee"
+      },
+      {
+        "value": 0.0,
+        "color": "#fffebe"
+      },
+      {
+        "value": 3.333333333333334,
+        "color": "#fdbf71"
+      },
+      {
+        "value": 6.666666666666668,
+        "color": "#ea5739"
+      },
+      {
+        "value": 10.0,
+        "color": "#a50026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2026_hot_frequency",
+    "title": "Hotspot frequency",
+    "unit": "%",
+    "date": "2026",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 100,
+      "palette": "YlOrRd"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2026_hot_frequency/overlay.png",
+      "values": "layers/summer_2026_hot_frequency/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#ffffcc"
+      },
+      {
+        "value": 16.666666666666668,
+        "color": "#ffe793"
+      },
+      {
+        "value": 33.333333333333336,
+        "color": "#febf5a"
+      },
+      {
+        "value": 50.0,
+        "color": "#fd8c3c"
+      },
+      {
+        "value": 66.66666666666667,
+        "color": "#f43d25"
+      },
+      {
+        "value": 83.33333333333334,
+        "color": "#c90823"
+      },
+      {
+        "value": 100.0,
+        "color": "#800026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "summer_2026_count",
+    "title": "Valid observation count",
+    "unit": "observations",
+    "date": "2026",
+    "category": "Historical heat",
+    "source": "Landsat 8/9 sampled summer observations",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 8,
+      "palette": "viridis"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/summer_2026_count/overlay.png",
+      "values": "layers/summer_2026_count/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#440154"
+      },
+      {
+        "value": 1.3333333333333333,
+        "color": "#443983"
+      },
+      {
+        "value": 2.6666666666666665,
+        "color": "#31688e"
+      },
+      {
+        "value": 4.0,
+        "color": "#21918c"
+      },
+      {
+        "value": 5.333333333333333,
+        "color": "#35b779"
+      },
+      {
+        "value": 6.666666666666666,
+        "color": "#90d743"
+      },
+      {
+        "value": 8.0,
+        "color": "#fde725"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "persistent_hotspots",
+    "title": "Persistent hotspot frequency",
+    "unit": "%",
+    "date": "2017â€“2026",
+    "category": "Persistent hotspots",
+    "source": "Landsat 8/9",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 100,
+      "palette": "YlOrRd"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/persistent_hotspots/overlay.png",
+      "values": "layers/persistent_hotspots/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#ffffcc"
+      },
+      {
+        "value": 16.666666666666668,
+        "color": "#ffe793"
+      },
+      {
+        "value": 33.333333333333336,
+        "color": "#febf5a"
+      },
+      {
+        "value": 50.0,
+        "color": "#fd8c3c"
+      },
+      {
+        "value": 66.66666666666667,
+        "color": "#f43d25"
+      },
+      {
+        "value": 83.33333333333334,
+        "color": "#c90823"
+      },
+      {
+        "value": 100.0,
+        "color": "#800026"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "persistent_year_count",
+    "title": "Qualifying summers",
+    "unit": "summers",
+    "date": "2017â€“2026",
+    "category": "Persistent hotspots",
+    "source": "Landsat 8/9",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 10,
+      "palette": "viridis"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/persistent_year_count/overlay.png",
+      "values": "layers/persistent_year_count/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#440154"
+      },
+      {
+        "value": 1.6666666666666667,
+        "color": "#443983"
+      },
+      {
+        "value": 3.3333333333333335,
+        "color": "#31688e"
+      },
+      {
+        "value": 5.0,
+        "color": "#21918c"
+      },
+      {
+        "value": 6.666666666666667,
+        "color": "#35b779"
+      },
+      {
+        "value": 8.333333333333334,
+        "color": "#90d743"
+      },
+      {
+        "value": 10.0,
+        "color": "#fde725"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "land_cover",
+    "title": "Land cover",
+    "unit": "class",
+    "date": "2021",
+    "category": "Land cover",
+    "source": "ESA WorldCover 2021",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 100,
+      "palette": "YlOrBr"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/land_cover/overlay.png",
+      "values": "layers/land_cover/values.png"
+    },
+    "legend": [
+      {
+        "value": 10,
+        "label": "Tree cover",
+        "color": "#006400"
+      },
+      {
+        "value": 20,
+        "label": "Shrubland",
+        "color": "#ffbb22"
+      },
+      {
+        "value": 30,
+        "label": "Grassland",
+        "color": "#ffff4c"
+      },
+      {
+        "value": 40,
+        "label": "Cropland",
+        "color": "#f096ff"
+      },
+      {
+        "value": 50,
+        "label": "Built-up",
+        "color": "#fa0000"
+      },
+      {
+        "value": 60,
+        "label": "Bare/sparse vegetation",
+        "color": "#b4b4b4"
+      },
+      {
+        "value": 70,
+        "label": "Snow and ice",
+        "color": "#f0f0f0"
+      },
+      {
+        "value": 80,
+        "label": "Water",
+        "color": "#0064c8"
+      },
+      {
+        "value": 90,
+        "label": "Herbaceous wetland",
+        "color": "#0096a0"
+      },
+      {
+        "value": 95,
+        "label": "Mangroves",
+        "color": "#00cf75"
+      },
+      {
+        "value": 100,
+        "label": "Moss and lichen",
+        "color": "#fae6a0"
+      }
+    ],
+    "categorical": true,
+    "source_multiplier": 1
+  },
+  {
+    "id": "tree_cover",
+    "title": "Tree-covered land",
+    "unit": "%",
+    "date": "2021",
+    "category": "Land cover",
+    "source": "ESA WorldCover 2021",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 100,
+      "palette": "YlGn"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/tree_cover/overlay.png",
+      "values": "layers/tree_cover/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#ffffe5"
+      },
+      {
+        "value": 16.666666666666668,
+        "color": "#edf8b2"
+      },
+      {
+        "value": 33.333333333333336,
+        "color": "#bce395"
+      },
+      {
+        "value": 50.0,
+        "color": "#77c679"
+      },
+      {
+        "value": 66.66666666666667,
+        "color": "#379e54"
+      },
+      {
+        "value": 83.33333333333334,
+        "color": "#0b713b"
+      },
+      {
+        "value": 100.0,
+        "color": "#004529"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "built_up",
+    "title": "Built-up land",
+    "unit": "%",
+    "date": "2021",
+    "category": "Land cover",
+    "source": "ESA WorldCover 2021",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 100,
+      "palette": "YlOrBr"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/built_up/overlay.png",
+      "values": "layers/built_up/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#ffffe5"
+      },
+      {
+        "value": 16.666666666666668,
+        "color": "#fff1ae"
+      },
+      {
+        "value": 33.333333333333336,
+        "color": "#fece65"
+      },
+      {
+        "value": 50.0,
+        "color": "#fe9829"
+      },
+      {
+        "value": 66.66666666666667,
+        "color": "#e1640e"
+      },
+      {
+        "value": 83.33333333333334,
+        "color": "#a93c03"
+      },
+      {
+        "value": 100.0,
+        "color": "#662506"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "cropland",
+    "title": "Cropland",
+    "unit": "%",
+    "date": "2021",
+    "category": "Land cover",
+    "source": "ESA WorldCover 2021",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 100,
+      "palette": "YlOrBr"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/cropland/overlay.png",
+      "values": "layers/cropland/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#ffffe5"
+      },
+      {
+        "value": 16.666666666666668,
+        "color": "#fff1ae"
+      },
+      {
+        "value": 33.333333333333336,
+        "color": "#fece65"
+      },
+      {
+        "value": 50.0,
+        "color": "#fe9829"
+      },
+      {
+        "value": 66.66666666666667,
+        "color": "#e1640e"
+      },
+      {
+        "value": 83.33333333333334,
+        "color": "#a93c03"
+      },
+      {
+        "value": 100.0,
+        "color": "#662506"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  },
+  {
+    "id": "green_cover",
+    "title": "Green cover",
+    "unit": "%",
+    "date": "2021",
+    "category": "Land cover",
+    "source": "ESA WorldCover 2021",
+    "bounds": [
+      [
+        51.42935846014145,
+        -0.030761924060498526
+      ],
+      [
+        52.10080191890377,
+        1.3064979981878455
+      ]
+    ],
+    "projected_bounds": {
+      "west": -3424.4017222360467,
+      "south": 6697596.578264792,
+      "east": 145438.69188070224,
+      "north": 6818372.295716233
+    },
+    "width": 1200,
+    "height": 974,
+    "colour_scale": {
+      "min": 0,
+      "max": 100,
+      "palette": "YlGn"
+    },
+    "encoding": {
+      "scale": 100,
+      "offset": 100,
+      "formula": "(red*65536+green*256+blue)/scale-offset"
+    },
+    "files": {
+      "overlay": "layers/green_cover/overlay.png",
+      "values": "layers/green_cover/values.png"
+    },
+    "legend": [
+      {
+        "value": 0.0,
+        "color": "#ffffe5"
+      },
+      {
+        "value": 16.666666666666668,
+        "color": "#edf8b2"
+      },
+      {
+        "value": 33.333333333333336,
+        "color": "#bce395"
+      },
+      {
+        "value": 50.0,
+        "color": "#77c679"
+      },
+      {
+        "value": 66.66666666666667,
+        "color": "#379e54"
+      },
+      {
+        "value": 83.33333333333334,
+        "color": "#0b713b"
+      },
+      {
+        "value": 100.0,
+        "color": "#004529"
+      }
+    ],
+    "categorical": false,
+    "source_multiplier": 1
+  }
+]
